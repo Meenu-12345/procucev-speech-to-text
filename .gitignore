@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Local database and runtime files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.log
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/

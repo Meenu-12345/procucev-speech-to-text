@@ -1,0 +1,8 @@
+streamlit>=1.50.0,<2.0.0
+streamlit-webrtc>=0.63.11,<1.0.0
+google-genai>=2.20.0,<3.0.0
+SQLAlchemy>=2.0.46,<3.0.0
+psycopg[binary]>=3.2.0,<4.0.0
+numpy>=2.0.2,<3.0.0
+av>=15.1.0,<16.0.0
+pytest>=8.4.2,<9.0.0
